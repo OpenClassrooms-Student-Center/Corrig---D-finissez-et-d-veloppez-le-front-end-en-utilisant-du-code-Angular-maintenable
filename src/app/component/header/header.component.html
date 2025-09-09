@@ -1,0 +1,13 @@
+<div class="heading">
+    <div class="center">
+        <div>{{ headerPage.title }}</div>
+    </div>
+    <div class="split">
+      @for (indicator of headerPage.indicators; track indicator.name) {
+        <div>
+          <p>{{ indicator.name }}</p>
+          <p>{{ indicator.value }}</p>
+        </div>
+      }
+    </div>
+</div>
